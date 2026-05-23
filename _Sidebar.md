@@ -1,4 +1,4 @@
-### Pages
-
-- [Home](./Home)
+- [[Home]]
 - [Variables](./Variables)
+- [Queries](./Queries)
+- [Scripting](./Scripting)
