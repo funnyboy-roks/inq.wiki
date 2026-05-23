@@ -20,7 +20,7 @@ certain duration with `persist="<duration>"`, such as `persist="1h"`.
 
 ## Example
 
-```
+```kdl
 variables {
     PORT 3000
     BASE_URL "http://localhost:${PORT}"
