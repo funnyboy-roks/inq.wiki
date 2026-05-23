@@ -1,4 +1,4 @@
 # Sidebar
 
-## [Home](./Home)
-## [Variables](./Variables)
+- [Home](./Home)
+- [Variables](./Variables)
