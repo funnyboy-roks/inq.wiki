@@ -1,0 +1,1 @@
+A block called `variables` can be added to the configuration to specify variables that can be used throughout the program.
