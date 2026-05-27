@@ -1,4 +1,5 @@
 - [[Home]]
 - [Variables](./Variables)
+- [Client](./Client)
 - [Queries](./Queries)
 - [Scripting](./Scripting)
